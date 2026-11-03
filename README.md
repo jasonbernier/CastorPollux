@@ -1,6 +1,7 @@
 # CastorPollux
 
-<img src="work/assets/castorpollux-gemini.png" alt="Castor and Pollux Gemini mark" width="160">
+<img align="left" src="work/assets/castorpollux-gemini.png" alt="Castor and Pollux Gemini mark" width="160"> [![CastorPollux Showcase](https://img.youtube.com/vi/HUn28lYxrNk/maxresdefault.jpg)](https://www.youtube.com/watch?v=HUn28lYxrNk)
+
 
 CastorPollux is a Windows desktop workbench for investigating binaries. It runs Ghidra and REA to collect disassembly, functions, cross-references, and reconstructed C-like pseudocode, then can ask an installed Codex, Claude Code, OpenCode, or local Ollama agent to review the saved evidence for possible vulnerabilities. Its output includes searchable evidence, coverage, logs, structured findings, and reports.
 
