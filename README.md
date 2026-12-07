@@ -39,7 +39,6 @@ If `ghidra_status` is `failed`, open **History → LOGS → ghidra.log** and ins
 | [In-app About](docs/ABOUT.html) and [architecture](docs/ABOUT.md) | Purpose, pipeline, limitations, privacy, optional features |
 | [Related tools](docs/ALTERNATIVES.md) | Ghidra, BinDiff, Binary Ninja and IDA overlap |
 | [Build from source](docs/BUILD.md) | Required tools, pinned upstream inputs, exact release layout |
-| [Publish to GitHub](docs/GITHUB_PUBLISHING.md) | Safe source push and separate release asset upload |
 | [Release notes](docs/RELEASE_NOTES.md) | Current changes and verification |
 | [Credits and notices](third_party/CREDITS.md) | Upstream projects and license locations |
 | [Commercial license audit](docs/COMMERCIAL_LICENSE_AUDIT.md) | Outstanding third-party redistribution obligations |
